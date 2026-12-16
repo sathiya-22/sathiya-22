@@ -27,7 +27,7 @@ Three processes run independently, every day. **Scout** pulls real pain points f
 <table>
 <tr><td align="center"><b>163</b><br><sub>days running</sub></td>
 <td align="center"><b>135</b><br><sub>repos generated</sub></td>
-<td align="center"><b>53</b><br><sub>Gemini passes</sub></td>
+<td align="center"><b>54</b><br><sub>Gemini passes</sub></td>
 <td align="center"><b>16</b><br><sub>Groq passes</sub></td></tr>
 </table>
 
